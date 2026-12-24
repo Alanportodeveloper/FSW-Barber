@@ -8,7 +8,7 @@ interface GetBookingsProps {
   date: Date
 }
 
-export const getBookings = ({ date }: GetBookingsProps) => {
+export async function getBookings({ date }: GetBookingsProps) {
   return db.booking.findMany({
     where: {
       date: {
